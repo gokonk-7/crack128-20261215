@@ -19,7 +19,8 @@ Pipeline per number:
      squared prime near 2^31 costs an isqrt instead of a rho search.
 
 Reads the single case file from $MAKEFUN_INPUT_DIR (default /input) and
-writes the answers to $MAKEFUN_OUTPUT_DIR (default /output).
+writes the answers to $MAKEFUN_OUTPUT_DIR (default /output), one output
+file per input case, factors in non-decreasing order.
 """
 
 import os
